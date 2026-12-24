@@ -3,21 +3,21 @@
     "id": "wasla",
     "name": "وصلة",
     "about": "تحكّم في كمبيوترك (ويندوز) من موبايلك الأندرويد، من أي مكان، من غير حد زمني للجلسة.",
-    "version": "1.6.0",
+    "version": "1.6.1",
     "released": "2026-12-24",
-    "release": "https://github.com/moodymahmoud1995-hub/barameg-book/releases/tag/wasla-1.6.0",
+    "release": "https://github.com/moodymahmoud1995-hub/barameg-book/releases/tag/wasla-1.6.1",
     "files": {
       "android": {
-        "name": "Wasla-1.6.0.apk",
-        "url": "https://github.com/moodymahmoud1995-hub/barameg-book/releases/download/wasla-1.6.0/Wasla-1.6.0.apk",
-        "bytes": 1059550,
-        "sha256": "eb9b53abae6ef679f6e25f07e1f6924c2a124717abcef43e325e586e58585b03"
+        "name": "Wasla-1.6.1.apk",
+        "url": "https://github.com/moodymahmoud1995-hub/barameg-book/releases/download/wasla-1.6.1/Wasla-1.6.1.apk",
+        "bytes": 1062512,
+        "sha256": "619eb0d4dc3c4e7693b62b3b0f473ef476f14678e322a0a440a33e729ec97945"
       },
       "windows": {
-        "name": "Wasla-Setup-1.6.0.exe",
-        "url": "https://github.com/moodymahmoud1995-hub/barameg-book/releases/download/wasla-1.6.0/Wasla-Setup-1.6.0.exe",
-        "bytes": 118867228,
-        "sha256": "3573e9c1c80769b4efd4d5caade845074e8288e96a0871501524c62ac4c13fb6"
+        "name": "Wasla-Setup-1.6.1.exe",
+        "url": "https://github.com/moodymahmoud1995-hub/barameg-book/releases/download/wasla-1.6.1/Wasla-Setup-1.6.1.exe",
+        "bytes": 118842831,
+        "sha256": "3e2f202f05d618be1b21aa0858a0d55b4b2062b741d63f6e24f47c12c3b9a561"
       }
     },
     "screenshots": [
