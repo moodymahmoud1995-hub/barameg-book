@@ -1,0 +1,26 @@
+[
+  {
+    "id": "wasla",
+    "name": "وصلة",
+    "about": "تحكّم في كمبيوترك (ويندوز) من موبايلك الأندرويد، من أي مكان، من غير حد زمني للجلسة.",
+    "version": "1.6.0",
+    "released": "2026-12-24",
+    "release": "https://github.com/moodymahmoud1995-hub/barameg-book/releases/tag/wasla-1.6.0",
+    "files": {
+      "android": { "name": "Wasla-1.6.0.apk", "url": "https://github.com/moodymahmoud1995-hub/barameg-book/releases/download/wasla-1.6.0/Wasla-1.6.0.apk", "bytes": 1059550, "sha256": "eb9b53abae6ef679f6e25f07e1f6924c2a124717abcef43e325e586e58585b03" },
+      "windows": { "name": "Wasla-Setup-1.6.0.exe", "url": "https://github.com/moodymahmoud1995-hub/barameg-book/releases/download/wasla-1.6.0/Wasla-Setup-1.6.0.exe", "bytes": 118867228, "sha256": "3573e9c1c80769b4efd4d5caade845074e8288e96a0871501524c62ac4c13fb6" }
+    },
+    "screenshots": [
+      "screenshots/wasla/01-home.png",
+      "screenshots/wasla/02-features.png",
+      "screenshots/wasla/03-control.png",
+      "screenshots/wasla/04-menu.png",
+      "screenshots/wasla/05-pet.png",
+      "screenshots/wasla/06-qaed.png",
+      "screenshots/wasla/07-second-screen.png",
+      "screenshots/wasla/08-files.png",
+      "screenshots/wasla/09-windows.png"
+    ],
+    "stats": { "server": "https://yygnvofzglitvpitretk.supabase.co", "app": "wasla" }
+  }
+]
