@@ -1,0 +1,120 @@
+# بينشر إصدار جديد في Releases من فرع upload/<البرنامج>-<الإصدار>:
+# الفرع فيه upload/release.json (اسم الإصدار والملفات وبصماتها) و upload/notes.md والملفات نفسها
+# (الملفات الكبيرة متقسمة لأجزاء أصغر من 100 ميجا عشان GitHub يقبلها).
+# قبل النشر: بيتأكد من البصمات، ولو في ملف تثبيت ويندوز بيجرّبه على ويندوز حقيقي (تثبيت، تشغيل، وإلغاء تثبيت).
+# بعد النشر بيمسح فرع upload، والنسخ القديمة بتفضل في Releases زي ما هي.
+name: Publish release
+
+on:
+  push:
+    branches: ['upload/**']
+
+permissions:
+  contents: write
+
+jobs:
+  assemble:
+    runs-on: ubuntu-latest
+    outputs:
+      ready: ${{ steps.a.outputs.ready }}
+      tag: ${{ steps.a.outputs.tag }}
+      windows: ${{ steps.a.outputs.windows }}
+    steps:
+      - uses: actions/checkout@v4
+      - id: a
+        name: Put the files together and check them
+        run: |
+          set -e
+          M=upload/release.json
+          tag=$(jq -r .tag $M)
+          echo "tag=$tag" >> "$GITHUB_OUTPUT"
+          mkdir -p dist
+          ready=true
+          for row in $(jq -r '.files[] | @base64' $M); do
+            f() { echo "$row" | base64 -d | jq -r "$1"; }
+            name=$(f .name); sha=$(f .sha256)
+            : > "dist/$name"
+            for part in $(f '.parts[]'); do
+              if [ ! -f "upload/files/$part" ]; then echo "waiting for $part"; ready=false; continue 2; fi
+              cat "upload/files/$part" >> "dist/$name"
+            done
+            got=$(sha256sum "dist/$name" | cut -d' ' -f1)
+            if [ "$got" != "$sha" ]; then echo "checksum mismatch for $name"; ready=false; fi
+          done
+          echo "ready=$ready" >> "$GITHUB_OUTPUT"
+          if ls dist/*.exe >/dev/null 2>&1; then echo "windows=true" >> "$GITHUB_OUTPUT"; else echo "windows=false" >> "$GITHUB_OUTPUT"; fi
+          ls -la dist
+      - if: steps.a.outputs.ready == 'true'
+        uses: actions/upload-artifact@v4
+        with:
+          name: dist
+          path: dist/
+
+  windows-check:
+    needs: assemble
+    if: needs.assemble.outputs.ready == 'true' && needs.assemble.outputs.windows == 'true'
+    runs-on: windows-latest
+    steps:
+      - uses: actions/download-artifact@v4
+        with:
+          name: dist
+          path: dist
+      - name: Install, run and uninstall on Windows
+        shell: pwsh
+        run: |
+          $ErrorActionPreference = 'Stop'
+          $setup = Get-ChildItem dist\*.exe | Select-Object -First 1
+          Write-Host "installing $($setup.Name)"
+          Start-Process -FilePath $setup.FullName -ArgumentList '/S' -Wait
+          $dir = Join-Path $env:LOCALAPPDATA 'Programs\Wasla'
+          foreach ($f in 'Wasla.exe','resources\app.asar','resources\bin\cloudflared.exe','resources\app.asar.unpacked\node_modules\koffi\build\koffi\win32_x64\koffi.node','Uninstall Wasla.exe') {
+            if (-not (Test-Path (Join-Path $dir $f))) { throw "missing after install: $f" }
+          }
+          if (-not (Test-Path "$env:APPDATA\Microsoft\Windows\Start Menu\Programs\وصلة.lnk")) { throw 'start menu shortcut missing' }
+          $env:WASLA_NO_TUNNEL = '1'; $env:WASLA_NO_ASK = '1'; $env:WASLA_DATA = Join-Path $env:RUNNER_TEMP 'wasla-data'
+          $p = Start-Process -FilePath (Join-Path $dir 'Wasla.exe') -ArgumentList '--hidden' -PassThru
+          $ok = $false
+          for ($i = 0; $i -lt 40 -and -not $ok; $i++) {
+            Start-Sleep -Seconds 2
+            foreach ($port in 47821..47830) {
+              try {
+                $r = Invoke-WebRequest -Uri "http://127.0.0.1:$port/health" -UseBasicParsing -TimeoutSec 2
+                Write-Host "health on $port : $($r.Headers['X-Wasla'])"
+                if ("$($r.Headers['X-Wasla'])" -like '1.6.0;*files*pet*qaed*') { $ok = $true; break }
+              } catch {}
+            }
+          }
+          $page = $null
+          if ($ok) { foreach ($port in 47821..47830) { try { $page = (Invoke-WebRequest -Uri "http://127.0.0.1:$port/barameg.js" -UseBasicParsing -TimeoutSec 2).Content; break } catch {} } }
+          Get-Process Wasla -ErrorAction SilentlyContinue | Stop-Process -Force
+          if (Test-Path "$env:WASLA_DATA\wasla.log") { Get-Content "$env:WASLA_DATA\wasla.log" -Tail 30 }
+          if (-not $ok) { throw 'Wasla did not start or the version/extras are wrong' }
+          if (-not $page -or $page -notmatch "WEB_VERSION = '1.6.0'") { throw 'control page is not the new one' }
+          Start-Process -FilePath (Join-Path $dir 'Uninstall Wasla.exe') -ArgumentList '/S' -Wait
+          Start-Sleep -Seconds 3
+          if (Test-Path (Join-Path $dir 'Wasla.exe')) { throw 'uninstall left Wasla.exe behind' }
+          Write-Host 'Windows install, run and uninstall: OK'
+
+  publish:
+    needs: [assemble, windows-check]
+    if: always() && needs.assemble.outputs.ready == 'true' && (needs.windows-check.result == 'success' || needs.windows-check.result == 'skipped')
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/download-artifact@v4
+        with:
+          name: dist
+          path: dist
+      - id: t
+        run: echo "title=$(jq -r .title upload/release.json)" >> "$GITHUB_OUTPUT"
+      - name: Publish to Releases
+        uses: softprops/action-gh-release@v2
+        with:
+          tag_name: ${{ needs.assemble.outputs.tag }}
+          target_commitish: main
+          name: ${{ steps.t.outputs.title }}
+          body_path: upload/notes.md
+          files: dist/*
+          make_latest: true
+      - name: Remove the upload branch
+        run: git push origin --delete "${{ github.ref_name }}"
