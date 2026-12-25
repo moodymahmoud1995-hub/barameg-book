@@ -224,6 +224,37 @@
     "icon": "data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAGAAAABgCAYAAADimHc4AAAE9UlEQVR4AeyZXWgcVRTH/7vNh1SKCgaND4nFCmIl2BerSGIKioWIYApSq7aNpQUt+FbBmtZa+uJrGvAlZqOxJuSlgoLgg6yKTSgFFdMaKLYJqLExrdlssh+TnRnvXXFMmqGzm8vM2Q3/MAd27p1zz8zvl3N3QuLJZNJlyDGIQ/20t7fHGNEzUOhRFKA/DA4OuqVGX1/fKZVTp4KHIQFPgOsCT7Y9jed3vXyL2IOGexp1yXf6+/s/VB/qVfAwILBMgIvFvIvZeRvX5vzjetpGfslFS0sLWlvbXkkkBr5StW9TwWONBJYJcGAVXGQsFws5B3U1wIONNWi6e0PxXI9l1bhtq1ZRxbZseQA7dz7blkgkJtTpRhU81kDAE+A4LtQBV+1F994ZR3ODMqAWrK+NYdvmOtRucKHR27aN0dFR9PT0YGRkBOl0urm/P7GoLuWxBgKeAA1e5zc31KLxrhr9cUU4DpC3Cti2fQd273sDr752GHsPHMaLL+0vSltxMU9KJuAJcDRh9dt/5U8L5y9nVkVuyYaDGNJqG5pJFTD995L6rihgPuOgmFtySV64nIAnQHeAowTosNVe5BdLav/PWg7SWRupjI35rIOs+lLWucsX5efSCXgC9G+x4l/cTlwloKRQCfUbN00eOnQwVnrJCriygm7hJgGu2k7ghe4Cy7Ywm5vCjdzv6i0p783pHcuynORD99VsrqDnqbpb8QTobUS/5ehO0G86c7lpnJ85gw8udWBo8iDOTHZh+OrruHjjS/WqmoJdcAZaH9m0o+qeuMJu2BOgwbsO1BYETGcnMHY9gQtzHyOuXkP/u+eU/Ru+m+3F4NTeE+2P3tGlx3t7e5tPn+7V7vQpo0wCngDdAQo//spfxs+ps/h1Mem7lPpzbf8nL3z9np78Zdp96oln9kz+m6tHGOUS8AQ46ot3wZrD+NznmMqM+a6jvmnbhzrHPtKTb35xYN9nE+8n9VuTztVjjPIJeAJctf+MXRvG1YULsF1r1UpxN3b/UOfoN3pi99nH352xLg1cWfge3/6RgI2CHmasgYAnIJvNIv7T7Wj64TFsvdjhxcPjHZPDnaOxT3edm9Lrnzx5KrF1/LkT+pqmH7cjcy4HW/2RpucY5RPwBBw9+nbs2LHuVXH8ePeK10x13rXiuu7u2FtHjqjdqfzizMD//5AhDBkCXgfIlGfVCAUQth8BCvCjEuEYBUQI268UBfhRiXCMAiKE7VeKAvyoRDhGARHC9itFAX5UIhyjgAhh+5WiAD8qEY5RQMiwg5angCBCIc9TQMiAg5angCBCIc9TQMiAg5angCBCIc9TQMiAg5angCBCIc9TQMiAg5angCBCIc9TQMiAg5ZfnwKCnrqC5ilAWAYFUIAwAeHy7AAKECYgXJ4dQAHCBITLswMoQJiAcHl2wPoRIPwkVVqeHSAsjgIoQJiAcHl2AAUIExAuzw6gAGECwuXZARQgTEC4PDvAUIBpOgWYEjTMpwBDgKbpFGBK0DCfAgwBmqZTgClBw3wKMARomk4BpgQN8ynAEKBpOgWYEjTMpwBDgKbp1SnA9KkrKJ8ChGVQAAUIExAuzw6gAGECwuXZARQgTEC4PDuAAoQJCJdnB1SPAOE7Xafl2QHCYimAAoQJCJdnB1CAMAHh8uwAChAmIFyeHUABwgSEyxc7IJlMugx/BmFy0e7/AQAA//8WOkE/AAAABklEQVQDAN+UqJ3aLwuVAAAAAElFTkSuQmCC"
   },
   {
+    "id": "daftar",
+    "name": "دفتر",
+    "about": "دفتر الشُكُك بتاع محلك في موبايلك: مين عليه فلوس وكام ومن إمتى، و«أخد» و«دفع» بدوسة، وتذكير بأدب على واتساب، ودفتر مشترك مع اللي بيساعدك بكود.",
+    "version": "1.0",
+    "released": "2026-12-25",
+    "release": "https://github.com/moodymahmoud1995-hub/barameg-book/releases/tag/daftar-1.0",
+    "files": {
+      "android": {
+        "name": "Daftar-1.0.apk",
+        "url": "https://github.com/moodymahmoud1995-hub/barameg-book/releases/download/daftar-1.0/Daftar-1.0.apk",
+        "bytes": 1886350,
+        "sha256": "1c14fc9802828dca49a7f93045ddeec4e8a5e9399fdbf069174a1cee4c4a3b63"
+      }
+    },
+    "screenshots": [
+      "screenshots/daftar/01-book.png",
+      "screenshots/daftar/02-customer.png",
+      "screenshots/daftar/03-add.png",
+      "screenshots/daftar/04-share.png",
+      "screenshots/daftar/05-members.png",
+      "screenshots/daftar/06-pdf.png",
+      "screenshots/daftar/07-coins.png",
+      "screenshots/daftar/08-dark.png"
+    ],
+    "stats": {
+      "server": "https://yygnvofzglitvpitretk.supabase.co",
+      "app": "daftar"
+    },
+    "icon": "data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAGAAAABgCAYAAADimHc4AAAE9UlEQVR4AeyZXWgcVRTH/7vNh1SKCgaND4nFCmIl2BerSGIKioWIYApSq7aNpQUt+FbBmtZa+uJrGvAlZqOxJuSlgoLgg6yKTSgFFdMaKLYJqLExrdlssh+TnRnvXXFMmqGzm8vM2Q3/MAd27p1zz8zvl3N3QuLJZNJlyDGIQ/20t7fHGNEzUOhRFKA/DA4OuqVGX1/fKZVTp4KHIQFPgOsCT7Y9jed3vXyL2IOGexp1yXf6+/s/VB/qVfAwILBMgIvFvIvZeRvX5vzjetpGfslFS0sLWlvbXkkkBr5StW9TwWONBJYJcGAVXGQsFws5B3U1wIONNWi6e0PxXI9l1bhtq1ZRxbZseQA7dz7blkgkJtTpRhU81kDAE+A4LtQBV+1F994ZR3ODMqAWrK+NYdvmOtRucKHR27aN0dFR9PT0YGRkBOl0urm/P7GoLuWxBgKeAA1e5zc31KLxrhr9cUU4DpC3Cti2fQd273sDr752GHsPHMaLL+0vSltxMU9KJuAJcDRh9dt/5U8L5y9nVkVuyYaDGNJqG5pJFTD995L6rihgPuOgmFtySV64nIAnQHeAowTosNVe5BdLav/PWg7SWRupjI35rIOs+lLWucsX5efSCXgC9G+x4l/cTlwloKRQCfUbN00eOnQwVnrJCriygm7hJgGu2k7ghe4Cy7Ywm5vCjdzv6i0p783pHcuynORD99VsrqDnqbpb8QTobUS/5ehO0G86c7lpnJ85gw8udWBo8iDOTHZh+OrruHjjS/WqmoJdcAZaH9m0o+qeuMJu2BOgwbsO1BYETGcnMHY9gQtzHyOuXkP/u+eU/Ru+m+3F4NTeE+2P3tGlx3t7e5tPn+7V7vQpo0wCngDdAQo//spfxs+ps/h1Mem7lPpzbf8nL3z9np78Zdp96oln9kz+m6tHGOUS8AQ46ot3wZrD+NznmMqM+a6jvmnbhzrHPtKTb35xYN9nE+8n9VuTztVjjPIJeAJctf+MXRvG1YULsF1r1UpxN3b/UOfoN3pi99nH352xLg1cWfge3/6RgI2CHmasgYAnIJvNIv7T7Wj64TFsvdjhxcPjHZPDnaOxT3edm9Lrnzx5KrF1/LkT+pqmH7cjcy4HW/2RpucY5RPwBBw9+nbs2LHuVXH8ePeK10x13rXiuu7u2FtHjqjdqfzizMD//5AhDBkCXgfIlGfVCAUQth8BCvCjEuEYBUQI268UBfhRiXCMAiKE7VeKAvyoRDhGARHC9itFAX5UIhyjgAhh+5WiAD8qEY5RQMiwg5angCBCIc9TQMiAg5angCBCIc9TQMiAg5angCBCIc9TQMiAg5angCBCIc9TQMiAg5angCBCIc9TQMiAg5ZfnwKCnrqC5ilAWAYFUIAwAeHy7AAKECYgXJ4dQAHCBITLswMoQJiAcHl2wPoRIPwkVVqeHSAsjgIoQJiAcHl2AAUIExAuzw6gAGECwuXZARQgTEC4PDvAUIBpOgWYEjTMpwBDgKbpFGBK0DCfAgwBmqZTgClBw3wKMARomk4BpgQN8ynAEKBpOgWYEjTMpwBDgKbp1SnA9KkrKJ8ChGVQAAUIExAuzw6gAGECwuXZARQgTEC4PDuAAoQJCJdnB1SPAOE7Xafl2QHCYimAAoQJCJdnB1CAMAHh8uwAChAmIFyeHUABwgSEyxc7IJlMugx/BmFy0e7/AQAA//8WOkE/AAAABklEQVQDAN+UqJ3aLwuVAAAAAElFTkSuQmCC"
+  },
+  {
     "id": "games",
     "name": "ألعاب برامج بوك",
     "about": "6 ألعاب من المتصفح بنفس الحساب: اكسب كوينز وافتح بيها المميزات في البرامج.",
