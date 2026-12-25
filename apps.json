@@ -463,15 +463,15 @@
     "id": "sarrafa",
     "name": "صرافة",
     "about": "بدّل كوينز برامج بوك بكروت شحن فودافون وأورانج واتصالات ووي: سعر بيتغير كل يوم، وتختار الكارت وشبكتك، والكارت بيوصلك بإشعار وتشحن بدوسة. جوايز بس، مش فلوس.",
-    "version": "1.0.1",
+    "version": "1.1",
     "released": "2026-12-25",
-    "release": "https://github.com/moodymahmoud1995-hub/barameg-book/releases/tag/sarrafa-1.0.1",
+    "release": "https://github.com/moodymahmoud1995-hub/barameg-book/releases/tag/sarrafa-1.1",
     "files": {
       "android": {
-        "name": "Sarrafa-1.0.1.apk",
-        "url": "https://github.com/moodymahmoud1995-hub/barameg-book/releases/download/sarrafa-1.0.1/Sarrafa-1.0.1.apk",
-        "bytes": 1883666,
-        "sha256": "648537b7bc98a61b0f71c77d1e0da64b3b439ce73363c95818d2edb5c5c19615"
+        "name": "Sarrafa-1.1.apk",
+        "url": "https://github.com/moodymahmoud1995-hub/barameg-book/releases/download/sarrafa-1.1/Sarrafa-1.1.apk",
+        "bytes": 1884882,
+        "sha256": "fb731ad4161c98198f3b01ad7bdb0412587e33209cb2f15e8968bc320b583f25"
       }
     },
     "screenshots": [
