@@ -2,16 +2,16 @@
   {
     "id": "book",
     "name": "برامج بوك",
-    "about": "كل برامج بوك في مكان واحد زي جوجل بلاي: تنزّلها بدوسة وبتتحدّث لوحدها على الواي فاي، وإشعار لما يبقى فيه تحديث أو برنامج جديد، ومهام كل يوم بكوينز، وكشف كوينزك، وأبطال الأسبوع. وكل ملف بيتأكد من بصمته قبل التسطيب.",
-    "version": "1.1",
+    "about": "كل برامج بوك في مكان واحد زي جوجل بلاي، كل برنامج في مربع وتحته صوره من جوه: تنزّلها بدوسة وبتتحدّث لوحدها على الواي فاي، وإشعار لما يبقى فيه تحديث أو برنامج جديد، ومهام كل يوم بكوينز، وكشف كوينزك، وأبطال الأسبوع. وكل ملف بيتأكد من بصمته قبل التسطيب.",
+    "version": "1.2",
     "released": "2026-12-25",
-    "release": "https://github.com/moodymahmoud1995-hub/barameg-book/releases/tag/book-1.1",
+    "release": "https://github.com/moodymahmoud1995-hub/barameg-book/releases/tag/book-1.2",
     "files": {
       "android": {
-        "name": "BaramegBook-1.1.apk",
-        "url": "https://github.com/moodymahmoud1995-hub/barameg-book/releases/download/book-1.1/BaramegBook-1.1.apk",
-        "bytes": 1897825,
-        "sha256": "4e88443c9f8ee8c27c4e62a1a886827c893b8c68ed84364c2abacdb575787ed7"
+        "name": "BaramegBook-1.2.apk",
+        "url": "https://github.com/moodymahmoud1995-hub/barameg-book/releases/download/book-1.2/BaramegBook-1.2.apk",
+        "bytes": 1898189,
+        "sha256": "e572f6994edeb50fec241b425bad9f8a416228166e01ed636425f83034ee9dbb"
       }
     },
     "screenshots": [
