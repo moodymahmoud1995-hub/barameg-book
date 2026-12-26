@@ -571,6 +571,38 @@
     "icon": "data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAGAAAABgCAYAAADimHc4AAAAAXNSR0IArs4c6QAACLdJREFUeJztnW1sFMcZx//P3Pth32EZFPNiE2JCaEKDaRoKglAiteVFCnEiJaKFqilpKsU2TdMPkWyIaoUaUlCEGhuDWkSjSlVJ0xcaOaYFKaEhtIi0UQqtFCcYiHHLmRfjO599vrd9+sExNvjufHfs7FzY/X263Z2d+Xv/ntnZZ2ZnCTowqeHZ+wXo64LEPcyYSYSZAMoBTNYj/wKgD8AFZnQT+IIG/lizicMDW1tO32rGlO+JxfV11UJgDRirMXzBzQejG4RDmob2/u0tB/PJImcDiuvr1gpCEwjz8ynwNuY0M9WHtjW/lctJWRtQVL/pq0LwywQszkueSWDGcSbthf6m1r9lk96WRRryN9S+LAT2EUza1OQAESoI9LRz+YPO2LH335kwfcajzz/v8XljvyHQo3qKNA2MPwQjjg3YtSuSLklaA9yba2e5QH8EsFCaQFPA/4zHae3gjpb/pToqUp7T+JTbxThoXXw9oAccDrSh8Sl3qqMpDfDHi34Foirp2szDQl+86LVUB8bdhH0NdY1EqDFElokgYL57+aJo9NjJ927aP0rRlpovCI1OE1E2vSOLHGHmpGbDgvDW3f8Z2XdDEyQ0scu6+PIgIptI0itj9103wLelZhURVipRZiKIsNK3pWbVyPawAY2NApp4JcN5FjpCmtg58lsAgD9+5ftEuFepKjNBmO9rqF2HEQMYbMV3DIaBFbjeBDF9Q7Ugs0GgRwCAfJs3LSbw31ULMiMMWiKItWrVQswKsVYtGFbIQRUMqhJEKFMtxLzwZMFsGaAKIpTZZc1cmOJMYm5xbMJ03RE7ugYdMiRMSIU3jpmexITpOvqduBrTP0LDTGV2Irh0zxnAktIIfrEwkFXapo5SNHeWyJCRlh/N6cULc3uzSrvxg2loD0zSXQMRXKkHZAxmRemA4WUunzJoeJmpsKsWAOcUPPzQD9C39kHdsnz70zN4cn8LEslk2jSt50pwp+cSyjzp04xAYN203Yw8A3hUdCRJmP2XSgDADN9knHhuM4pdKUfodKGkuAhvPLMJ6/e3YjCW+j50uGcSDvfMTpvH+ZVn4P6s2ZdpgOFN0PcWL5d68Ucguw2/3vgs7LbCHt4w3IC5U+8wrCyy2/HGM5vgdToNKzNXDDfA7/YaWt5wTagpWBMKohckm0I2wRQGoIBNkGZAT9Qx5rf63i5yNOHSGM2BqLwndWkGnLzmxr7zfhy55EVTR6msYlLisaU3PFsTmjpKceSSFz8/58c/rsnrtZF/c528Tm4K2p5+Dstmz5FaRjAexYdXL2buvSeSWP/LPRiIRqVqmQjD2wZmTXoZfocLX5k6E1ejEcS19E+6LY+tx3cP7JeuJxOGG5BkYyqc22bHDG9xxjSXnR5wNAZyqbsxm6YXlI7EuS6wJr9WpsP0BiChAUnLANNSGB10AB+dP4shnXokNpsNX5wzV5e8ZGPVAMUUTA3wuj2wC31Cx7YCD0GPpWAMqCibplqCEqwmSDGWAYopmCZocGgImqQHIiEIXrdHSt63ihQD5hVHsbEiiLuL4uOO3dvbjFhk/KhYbCgCTZMTpiAi2D3jDbhrcBBvriOQNwCi9IsGfBJ2YN+nk/FxWP+QhRQDfjzvKh6emmbeTbwT2nhfIHuYPlWZkwAsrSAAQxnPXVIaQbk3gW++P113XbrfA6Y4E1hWWhiTnvRkaekgiuz6N5G6G3AlZserZ42dZmgEzWdLEE7o32eRNiBzhyuJyqLxk6J+svoxVE0vl1FkznR0d+GHe1tgq5gGZHh46ww70ROV83AnrRfUE7WhJzr+xhdyzIHw3SOr2JwI2514r4th97hBDjUdwoLphnYFLiKWZhrhRBARKssrdNdkBAVjwOBQJO9oaN4rDxYA1pOwYgqmBsy78y7VEpRg1QDFWAYoxjJAMZYBirEMUIxUA75dEcSeqgAW+DNHGwuRBf4h7K0KYEN5UGo50rqhD5QMYef8ywCA+3xRLH93lqyipNC6oAeVRXFUTw/jVMiNU0Epr1PLqwHTXaMB+PIs3kYvNGZ4RvVXePILkWSDdQ9QjGWAYgw3YCCm9oWIsfQNhFVLMN6Ajy5dNLrItHR0X1AtwXgDWo8fRf9Q2uX0DSMaj+HVg78b3hDqWmJ50dAx0zw8NkZgzZnRYx88fn0eAjmnwlG5CaJEv8U6MhG41otT5zpx5J3dOPRkL2YUCwBnM57DEkcclIejOXYZb//5RTz6uqHvCqLtW4QZxdldWJkGyKt7ObwL1tln7MWHIHQGs//TBeS9QUP+hto+EPn1zjjbJcvCCSHtKXMiFviHMMk+sfmyliwDc9DOhAABuhtwJWbDlauFOR9zhH8F5S+bkwkmBAQxZbewm4XuEFNAMMEyQBFMCAiwZYAyGAEB8AnVOswLnxAhJ7eBuV+1FNPB3B9ycptAY2uYidpV6zEbTNSOxtbwZx9w4Ly+hWuRP6zhAEaehEPOqb8FcMtfh7bIEsa/+11T3sT1L+kdPcrOZYsuEmGdam1mgIX2nehLOz/BzROLfZtrjxFomTJlZoDx1+C2lhUjmzdEpDSiF5WIMhEac/3Y7RsiTLF3T553PbSohMj6bLkMmPGz/u27943dlyrQTb6GukPWZw31hn8fbNr9xPAnxEZJFRTnUGLwCTB/aJy42xzmU0HHwIabLz7SDsjs2N8fS4hHmHHZCH23NYzuGCXXoPG1lPMz0w4LRXY0d4cijlkM/pNUgbcxDLwedIbvjjTt/W+6NNkMdpK/oa6BwVsp04IKFtdhZgahMdS0+6WJ0mY1zhY9dvKYe+mX25jEfUT4fL4PahDMOE6a9nhoe+uBbNLn/B/t21KzijT6KYjuz0vh7ctpZqoPbWt+K5eT8m5SiuvrqoXAGjBWgzAz33w+1zC6QTikaWjv396SV0BTlzbd21D7JRvR1wRzJYPKadiQclkfiVNAH4ALzOgmQrfGWocGPjKwbc+pW834/7ZBmYyBjh3VAAAAAElFTkSuQmCC"
   },
   {
+    "id": "khazna",
+    "name": "خزنة",
+    "about": "خزنة صور متشفّرة وقفل للتطبيقات برقم سري أو بصمة: حط الصور الخاصة في الخزنة وامسحها من المعرض، واقفل واتساب أو البنك أو أي تطبيق، فلو حد مسك موبايلك ميعرفش يفتحهم.",
+    "version": "1.0",
+    "released": "2026-12-26",
+    "release": "https://github.com/moodymahmoud1995-hub/barameg-book/releases/tag/khazna-1.0",
+    "files": {
+      "android": {
+        "name": "Khazna-1.0.apk",
+        "url": "https://github.com/moodymahmoud1995-hub/barameg-book/releases/download/khazna-1.0/Khazna-1.0.apk",
+        "bytes": 1893470,
+        "sha256": "fbe129543bc32287eebd311d72e181d717a33d1e7895324ba87f425273e79ef3"
+      }
+    },
+    "screenshots": [
+      "screenshots/khazna/01-vault.png",
+      "screenshots/khazna/02-apps.png",
+      "screenshots/khazna/03-unlock.png",
+      "screenshots/khazna/04-viewer.png",
+      "screenshots/khazna/05-setup.png",
+      "screenshots/khazna/06-apps-perms.png"
+    ],
+    "changes": [
+      "أول نسخة: خزنة صور متشفّرة وقفل للتطبيقات بالرقم السري أو البصمة"
+    ],
+    "stats": {
+      "server": "https://yygnvofzglitvpitretk.supabase.co",
+      "app": "khazna"
+    },
+    "icon": "data:image/png;base64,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"
+  },
+  {
     "id": "games",
     "name": "ألعاب برامج بوك",
     "about": "6 ألعاب من المتصفح بنفس الحساب: اكسب كوينز وافتح بيها المميزات في البرامج.",
