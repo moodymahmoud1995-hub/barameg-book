@@ -10,7 +10,7 @@
 
 | | التحميل | الحجم |
 |---|---|---|
-| موبايل أندرويد | [BaramegBook-1.3.apk](https://github.com/moodymahmoud1995-hub/barameg-book/releases/download/book-1.3/BaramegBook-1.3.apk) | 2 ميجا |
+| موبايل أندرويد | [BaramegBook-1.4.apk](https://github.com/moodymahmoud1995-hub/barameg-book/releases/download/book-1.4/BaramegBook-1.4.apk) | 2 ميجا |
 
 **إزاي تبدأ:** ثبّت برامج بوك، ودوس «نزّل» جنب أي برنامج. أول مرة أندرويد هيطلب «السماح من المصدر ده» مرة واحدة بس. وادخل بحساب برامج بوك عشان مهام النهارده تتحسب.
 
