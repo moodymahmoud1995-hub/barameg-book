@@ -160,7 +160,7 @@
 
 | | التحميل | الحجم |
 |---|---|---|
-| موبايل أندرويد | [Sallatna-1.3.apk](https://github.com/moodymahmoud1995-hub/barameg-book/releases/download/sallatna-1.3/Sallatna-1.3.apk) | 13 ميجا |
+| موبايل أندرويد | [Sallatna-1.4.apk](https://github.com/moodymahmoud1995-hub/barameg-book/releases/download/sallatna-1.4/Sallatna-1.4.apk) | 13 ميجا |
 
 **إزاي تبدأ:** ثبّت سلّتنا على موبايلك وموبايل اللي معاك في البيت، واعمل بيت جديد، وابعت كود البيت للتاني يكتبه في أول التطبيق.
 
