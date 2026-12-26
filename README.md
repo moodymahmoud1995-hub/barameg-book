@@ -524,7 +524,7 @@
 
 | | التحميل | الحجم |
 |---|---|---|
-| موبايل أندرويد | [Dori-1.0.apk](https://github.com/moodymahmoud1995-hub/barameg-book/releases/download/dori-1.0/Dori-1.0.apk) | 2 ميجا |
+| موبايل أندرويد | [Dori-1.1.apk](https://github.com/moodymahmoud1995-hub/barameg-book/releases/download/dori-1.1/Dori-1.1.apk) | 2 ميجا |
 
 **إزاي تبدأ:** زبون: ثبّت دوري واكتب كود المحل ودوس «خد دوري»، وروح اقضي مشوارك. صاحب محل: افتح «محلي» وادخل بحساب برامج بوك وافتح طابور، وحط الكود على الباب أو ابعته للزباين.
 
