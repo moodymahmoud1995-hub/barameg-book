@@ -115,7 +115,7 @@
 
 | | التحميل | الحجم |
 |---|---|---|
-| موبايل أندرويد | [Jorea-1.3.1.apk](https://github.com/moodymahmoud1995-hub/barameg-book/releases/download/jorea-1.3.1/Jorea-1.3.1.apk) | 2 ميجا |
+| موبايل أندرويد | [Jorea-1.4.apk](https://github.com/moodymahmoud1995-hub/barameg-book/releases/download/jorea-1.4/Jorea-1.4.apk) | 2 ميجا |
 
 **إزاي تبدأ:** ثبّت جرعة، واكتب بتصحى وتنام إمتى. صوّر علب أدويتك وابعتها لـ Claude من جوه التطبيق، وهو يرجّعلك الجدول كله متظبط، أو ضيف كل صنف بإيدك.
 
