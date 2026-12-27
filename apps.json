@@ -605,6 +605,39 @@
     "package": "com.khazna.app"
   },
   {
+    "id": "lamaa",
+    "name": "لمعة",
+    "about": "شيل الخلفية من أي صورة في ثواني، وخليها شفافة أو حط لون أو خلفية جديدة، ووضّح الصور الباهتة والمضلمة والصغيرة. كله على موبايلك ومن غير علامة مائية.",
+    "version": "1.0",
+    "released": "2026-12-27",
+    "release": "https://github.com/moodymahmoud1995-hub/barameg-book/releases/tag/lamaa-1.0",
+    "files": {
+      "android": {
+        "name": "Lamaa-1.0.apk",
+        "url": "https://github.com/moodymahmoud1995-hub/barameg-book/releases/download/lamaa-1.0/Lamaa-1.0.apk",
+        "bytes": 81352586,
+        "sha256": "ec63662ec7134a0e0356d63c9b9a62ef20f9926b28a1ce60b6e2a091bb4d1fdd"
+      }
+    },
+    "package": "com.lamaa.app",
+    "screenshots": [
+      "screenshots/lamaa/01-home.png",
+      "screenshots/lamaa/02-cut.png",
+      "screenshots/lamaa/03-cut-yellow.png",
+      "screenshots/lamaa/04-cut-photo.png",
+      "screenshots/lamaa/05-clear.png",
+      "screenshots/lamaa/06-home-dark.png"
+    ],
+    "changes": [
+      "أول نسخة: شيل الخلفية من أي صورة، ووضّح الصور الباهتة، من غير علامة مائية"
+    ],
+    "stats": {
+      "server": "https://yygnvofzglitvpitretk.supabase.co",
+      "app": "lamaa"
+    },
+    "icon": "data:image/png;base64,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"
+  },
+  {
     "id": "games",
     "name": "ألعاب برامج بوك",
     "about": "6 ألعاب من المتصفح بنفس الحساب: اكسب كوينز وافتح بيها المميزات في البرامج.",
