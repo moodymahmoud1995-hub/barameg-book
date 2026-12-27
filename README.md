@@ -718,7 +718,7 @@
 
 | | التحميل | الحجم |
 |---|---|---|
-| موبايل أندرويد | [Khazna-1.1.apk](https://github.com/moodymahmoud1995-hub/barameg-book/releases/download/khazna-1.1/Khazna-1.1.apk) | 2 ميجا |
+| موبايل أندرويد | [Khazna-1.2.apk](https://github.com/moodymahmoud1995-hub/barameg-book/releases/download/khazna-1.2/Khazna-1.2.apk) | 2 ميجا |
 
 **إزاي تبدأ:** اختار رقم سري من 4 لـ 8 أرقام وفعّل البصمة لو عايز. من «الخزنة» دوس «ضيف صور» واختار من المعرض، وبعدين امسح الأصل. ومن «قفل التطبيقات» اسمح بالإذنين واختار التطبيقات اللي تتقفل.
 

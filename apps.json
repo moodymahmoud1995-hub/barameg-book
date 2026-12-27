@@ -575,15 +575,15 @@
     "id": "khazna",
     "name": "خزنة",
     "about": "خزنة صور متشفّرة وقفل للتطبيقات برقم سري أو بصمة: حط الصور الخاصة في الخزنة وامسحها من المعرض، واقفل واتساب أو البنك أو أي تطبيق، فلو حد مسك موبايلك ميعرفش يفتحهم.",
-    "version": "1.1",
+    "version": "1.2",
     "released": "2026-12-27",
-    "release": "https://github.com/moodymahmoud1995-hub/barameg-book/releases/tag/khazna-1.1",
+    "release": "https://github.com/moodymahmoud1995-hub/barameg-book/releases/tag/khazna-1.2",
     "files": {
       "android": {
-        "name": "Khazna-1.1.apk",
-        "url": "https://github.com/moodymahmoud1995-hub/barameg-book/releases/download/khazna-1.1/Khazna-1.1.apk",
-        "bytes": 1893146,
-        "sha256": "684cc356af054f0cee55233adcbb07d85a248e5a8943fdd0317a578d6a5ccf66"
+        "name": "Khazna-1.2.apk",
+        "url": "https://github.com/moodymahmoud1995-hub/barameg-book/releases/download/khazna-1.2/Khazna-1.2.apk",
+        "bytes": 1893182,
+        "sha256": "67d07e23ded1b238c3a0d258a886b2e471228d2836516a6b81cc64cd4a869545"
       }
     },
     "screenshots": [
@@ -595,7 +595,7 @@
       "screenshots/khazna/06-apps-perms.png"
     ],
     "changes": [
-      "خزنة بقت كلها ببلاش: صور من غير حد، وقفل أي عدد تطبيقات، من غير كوينز"
+      "خزنة كلها ببلاش، وشيلنا زرار المميزات من فوق خالص"
     ],
     "stats": {
       "server": "https://yygnvofzglitvpitretk.supabase.co",
