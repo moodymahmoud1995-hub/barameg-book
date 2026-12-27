@@ -671,6 +671,39 @@
     "icon": "data:image/png;base64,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"
   },
   {
+    "id": "montag",
+    "name": "مونتاج",
+    "about": "محرر فيديو من غير علامة مائية: قص الفيديو، وخلّيه بمقاس تيك توك 9:16 أو مربع، وحط كلام بألوان وأشكال يظهر في وقته، وموسيقى من موبايلك، وصدّره نضيف وابعته لتيك توك على طول.",
+    "version": "1.0",
+    "released": "2026-12-27",
+    "release": "https://github.com/moodymahmoud1995-hub/barameg-book/releases/tag/montag-1.0",
+    "files": {
+      "android": {
+        "name": "Montag-1.0.apk",
+        "url": "https://github.com/moodymahmoud1995-hub/barameg-book/releases/download/montag-1.0/Montag-1.0.apk",
+        "bytes": 4157409,
+        "sha256": "adf740c9a0736b5d5ccbbb9f7f7d40be3b5737cbaf016dbed76497400ad02c25"
+      }
+    },
+    "package": "com.montag.app",
+    "screenshots": [
+      "screenshots/montag/01-editor.png",
+      "screenshots/montag/02-text.png",
+      "screenshots/montag/03-music.png",
+      "screenshots/montag/04-done.png",
+      "screenshots/montag/05-trim.png",
+      "screenshots/montag/06-home.png"
+    ],
+    "changes": [
+      "أول نسخة: قص الفيديو وحط كلام وموسيقى وصدّره من غير علامة مائية"
+    ],
+    "stats": {
+      "server": "https://yygnvofzglitvpitretk.supabase.co",
+      "app": "montag"
+    },
+    "icon": "data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAGAAAABgCAYAAADimHc4AAAAAXNSR0IArs4c6QAACeNJREFUeJztnXtwVNUdxz+/u0s2ISSh8kgCu7yFojzEV4KCohZRJCtSqbQV7bTVqq1ih2qrVkE6WtqOddDO1Gnro05FHUYKJIQRLINUSEgFwYhVaBDMxoRXQkhINsnu/fWPEARJMGz27uVm9/PX3tc533u+e8+95/zuOVeIAsVe/ziEqSijFPWCeEXwAb2jkf45wBFVykEDAuWI7DJV1l4RWFna1YQl0gO3+PJmqsp04EYEb1eFOBIlAKwR0cKc8vwVkSRx1gYUDfD7celTgoyJJMPuiiqlhvJITsWq1WdzXKcNKPHmXW3CYkRyI1IYJyhscoXDD1/+xerNndn/aw1QkBJv3m9V5JdRURgnKPp0bnn+rwX0TPud0YDN3tkphgRfB7k56grjAFWWK57brwgsa+xonw4N2JY9fXCTy/1PESZYpjAu0K1JiP/i8lVftLfVaG/lZ0OmJDe73CsShR8N5JImpeCzIVOS29vargH7w+mvIlxkubY4QYQJ+8Npr7S37TQDirz+hcDsmCiLK+S2Yu+MX5229uSFouybRuNylYrgiqm2OEGVsCuk4y+vyt/Ztu6UK0BcrmcThW8dIrhMtzxz8roTBpR4/TcgTLNFWTwhTCvx+m9oWzRobWwZpvDMGQ9MEDXCon9o+20AlAyccTdwga2q4ghBxhT7/HNoM8A0jET/TszRKbQZIHC93XLiDUXyAKR4YF4uhhTZLSguMXWiIcJMu3XEKyLMNBRJdDnYhCIXGaBZdguJY3obCAkDbELRLEO7z5sLzkPIMgTx2K0jXhHE0248IEHsSBhgMwkDbMYdi0ySsvuQ9cM8Mq6aQM/RQ2KRZcQ0/HcvtRs/oOqlfJorD1uenxT7/Gd8b6Wr9J11DUMX34eRnGRlNlHHDDaz56HnObxyo6X5WFoFeQZlMfT3P3Vc4QMYyUkMXXwfniHZ1uZjZeLeX3wPI6mHlVlYiis1Be+DcyzNw1IDeo0dYWXyMaHX+PMtTd8yA8SThGeotZdvLPAMzba0CrXMAG1qRiTi4QfnFGaw2bK0LXsMVVW0scn5JqilD4nWGSAiSOCQVcnHDKv/PomWsM1Y2xLuk25p8jHBqVUQgJ6X5vh7gJqmpeknqiCbcYwBdSUfs/eJvxA6Ume3lKjiGAM0HGb/K6vZPvkeql4uQENhuyVFBccY0Ea4tp59C/7Kh1Pvp3bDNrvldBnHGdBGsKyCT+54kk/mPknwfwG75USMYw1oo/bdbeyYer9j7w+ONwCAsOnY+4NjDOhMe+Lk+0Pjp/tioqurOMYA7WSL1OPrj/fBOaSMHGS5pmgQk6B8LHBlpDLw/u+Q9YMZSJJzTss5SjtAPElk3+VnwE9uwZXRy245Z41zDRCh363X4Ht4Lj0yz7NbTcQ40oD0SeMZsuBHpIwabLeULuOYmzBAyqhBfPO1RYxeuiiiwlfT5LP33j/jPns2lnRB4dnjGAN6jRvBuLeXkDF5fETHHztUzd/yfszLs+6hem/7LeeKD3byov8ult45n+ZjHU7xE1UcY4CRmgJG5HLrD1Szb/M2ws0trHhw0WnbzXCY5T9bAMCudZsIHo1Nq9oxBnSVzAtGMOmBOwEo27CFj1asO2V70QtLqdq5G4BpC+eRnt0/JrosvQnL7gorkz9rrvu2nx2v53P0wGHy5z/FqGHD6JHsoe5QNWsXPQfAgNEjyL16EuxqraYSQfko0iPZw6zH5gFQf7iGdX9+FYD8Z14g1NSMGAa3Pv7zmIZR4y4of/6Maxi79lpKV69n8xsrSR88gJ3/2gTA5LvmkJkz7tQDEkH56HPTHx9j93v/oaUxSMao1vEK6QP6c+3CeZBy6tRuVgflHdkQ6yppmX2ZtnAe9QcOM/aWaexeX8TYmVPpkdLuvHqWEhcGaGOA0P5CtKEccfdEeg5hxFWXUROoBmDkdVcycIyP0Od/x2wsBzOE0XMQ7uybwf0NS7VZakBgaym+S8d1Yk+rMAlVLCf0+augLSet38hbj/6J+qNp3Lt+GfkPPcmISwzyHkj98siaLYSqCjkSsnYSMUufgkpeXGZl8l+LBvcTKv/HicI/UhmiucGkpckkydPCoT2VLH/gCeoP1oHZuk9jXZjag8cjauFjeBrzcaVadyO29ArY9UYhZXNmMPzqHCuz6ZDw/jVgNgGw6tkadqxrxNUDZs7vzW0L+lC2LciwaRO4dNIOBo3xULy8jndeqkNNZfJ305gyN52Uni30nuji8DvWzGVo6RWQbiSx9I757F7fqYnEo455bA8A9TVhSte39u2EW2D72tbfwy9Oxt3yKYPGtE4WsG1NA2oCCNvfbjgRhUsZ7NArYHhyBpW1lbwy616GTb6MfiOH0qtfHyuzPIWRoyvp2w9SexukZhjUVbc+Uvb1fXnagZ01ZA/kxPrDFa3VT3o/14lH6HCDdRotH6Za1lTLzqYaK7PokAnTejJjXutcJOU7m3h/9TEy+ru5LK8naX3ctARN3lxYzfef7oMYQnVFC+8XHKOpUbnc34vMYa0DDMueclNfak1lYbkBANWhIB831XDMbKFJrW3YnIwYcOfiPvjGtD8fSeHzR9i6poHr704nZ2b74cwjm4V9z1k30jMmBtiJK1UZMDfEeVO+PE0zqFS+5ubQOqO1u02UzFvCZM4KI+7jLXdTOVjgonKZC22xrjXf7Q1ow5WieAYo4UZoPiBo6PRClR6KJ0sRNzRVCGaz9d0ocdESBgg3Cg1lZy5QbRGC5bHtu4qr7uhzEQOotVtEHFNroFTZrSJuUaoMRRMG2ISiVYZI4gqwCxGqDFQSBtiFSpWBUGy3jrhFKDbSgkcLVHHe2B6Ho0pdWvBogXHhwQ31Ilpot6B4Q0QLLzy4of54Q0wi+hZugsgReIO2F78UjGKvf7sIY+0WFg8o+lFuef54AbPtEyamIfqE3cLiBZfKQwLHY28nUezL+zfIJNuUxQGq+u7EQP6UtmXjKxsft0VVHGGoPnLK8skLEwMFG1CWxFxVvKAsyakoOOWDSad1fivIFq9/TeKzhlFG9a2cQP7sr37i/LR4gICGgsxG2R5Tgd0Z1Q8z3XW3t/d9+XYDMpMOrapDW/JU9WBMBHZnlICJTh+6d0Owvc0dRsRyK9YElOTBoCstFdit0Tcz3UfPvyJQ0OFQoa8NgCpIsS/vUVF+c06+7H8u0vpK3cLcQP7powG/QqcLtDj7pkvU7VoicGVX9XVnFDZJKDwvt3L11s7sf9b/6BKv/wYT/R0idr53fs6hSqmhPJJTsWr12RwXcZWyxZc3U1WmAzcieCNNx9EoAWCNiBbmlOdH1KEZlTq9KHvGxbiMbwk6XMEH4hXBR/f5SNwRVcpBA4IEED5FWZcbWPVhVxP+PzsMSOYcsGOAAAAAAElFTkSuQmCC"
+  },
+  {
     "id": "games",
     "name": "ألعاب برامج بوك",
     "about": "6 ألعاب من المتصفح بنفس الحساب: اكسب كوينز وافتح بيها المميزات في البرامج.",
