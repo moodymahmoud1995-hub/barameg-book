@@ -704,6 +704,39 @@
     "icon": "data:image/png;base64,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"
   },
   {
+    "id": "shashti",
+    "name": "شاشتي",
+    "about": "مسجّل شاشة من غير علامة مائية: سجّل لعبة أو شرح أو أي حاجة على موبايلك، بصوت الموبايل نفسه أو المايك أو الاتنين، ووقّف مؤقت وكمّل من الإشعار، والتسجيل بيتحفظ في المعرض جاهز تبعته أو تعدّله في مونتاج.",
+    "version": "1.0",
+    "released": "2026-12-27",
+    "release": "https://github.com/moodymahmoud1995-hub/barameg-book/releases/tag/shashti-1.0",
+    "files": {
+      "android": {
+        "name": "Shashti-1.0.apk",
+        "url": "https://github.com/moodymahmoud1995-hub/barameg-book/releases/download/shashti-1.0/Shashti-1.0.apk",
+        "bytes": 1890554,
+        "sha256": "e35a320eab21049591e4767500c977068dec17c024eb9d317a122c1ee5e3065a"
+      }
+    },
+    "package": "com.shashti.app",
+    "screenshots": [
+      "screenshots/shashti/01-home-empty.png",
+      "screenshots/shashti/02-settings.png",
+      "screenshots/shashti/03-live.png",
+      "screenshots/shashti/04-viewer.png",
+      "screenshots/shashti/05-home.png",
+      "screenshots/shashti/06-countdown.png"
+    ],
+    "changes": [
+      "أول نسخة: سجّل شاشتك بصوت الموبايل أو المايك من غير علامة مائية"
+    ],
+    "stats": {
+      "server": "https://yygnvofzglitvpitretk.supabase.co",
+      "app": "shashti"
+    },
+    "icon": "data:image/png;base64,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"
+  },
+  {
     "id": "games",
     "name": "ألعاب برامج بوك",
     "about": "6 ألعاب من المتصفح بنفس الحساب: اكسب كوينز وافتح بيها المميزات في البرامج.",
