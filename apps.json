@@ -737,6 +737,39 @@
     "icon": "data:image/png;base64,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"
   },
   {
+    "id": "mohadrati",
+    "name": "محاضرتي",
+    "about": "مسجّل المحاضرات للطلبة: بيسجّل المحاضرة كلها والموبايل في جيبك، ويكتبها كلام على الموبايل نفسه، ويلوّن النقط المهمة اللي الدكتور ركّز عليها، ويرتّب المحاضرات بالمادة والترم. وفيه «مكتبة الطلبة» تسمع وتنزّل منها محاضرات زمايلك في نفس الكلية.",
+    "version": "1.0",
+    "released": "2026-12-27",
+    "release": "https://github.com/moodymahmoud1995-hub/barameg-book/releases/tag/mohadrati-1.0",
+    "files": {
+      "android": {
+        "name": "Mohadrati-1.0.apk",
+        "url": "https://github.com/moodymahmoud1995-hub/barameg-book/releases/download/mohadrati-1.0/Mohadrati-1.0.apk",
+        "bytes": 8365783,
+        "sha256": "c9447effef65fa8aca8577566f4a6ad9e79b796df56e272ebcce8066e47dbe6a"
+      }
+    },
+    "package": "com.mohadrati.app",
+    "screenshots": [
+      "screenshots/mohadrati/01-text.png",
+      "screenshots/mohadrati/02-recording.png",
+      "screenshots/mohadrati/03-important.png",
+      "screenshots/mohadrati/04-home.png",
+      "screenshots/mohadrati/05-library.png",
+      "screenshots/mohadrati/06-welcome.png"
+    ],
+    "changes": [
+      "أول نسخة: سجّل المحاضرة واقراها كلام، والنقط المهمة ملوّنة، ومكتبة الطلبة"
+    ],
+    "stats": {
+      "server": "https://yygnvofzglitvpitretk.supabase.co",
+      "app": "mohadrati"
+    },
+    "icon": "data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAGAAAABgCAYAAADimHc4AAAAAXNSR0IArs4c6QAACI5JREFUeJztnXtsFNcVxr9zd71e2+t1MBiWYJtQVJCJQw0pYDBRQOERiEqtvERSoiIioShglzT1trSpZDVqhYHIAhMLKSCVtFUgQEORMVFSGgjljSmJgYApBgUDS8DA7tqAHzunf1imOKzNemZ37qxnfn+xM/fe8zHfzpnZM9dzCVEg5Ve/GC2EMl0AIxnIJCATTFkgPBKN8aXDuAXiiww0ENNFhbhOIf6suWxNrdahSW3HVO/iQgGaDWAWQJlahcQn3ABgpwKuDi5fs03NCL02INW7eI5g8UcQctUE7LtwLROWBsoqdvSmV8QGuEqKnhaEZQTKV6XPJDDzPhbkDZat3h9Je1sEbSjNW7RMEK0j06aayCGibAJed0wa72jdf/iLh7bvce9bbyW57aGPiPDTaIo0D/x3f5t9HsrL73TXolsDnG8vGppoE58ANCZm+swAo6aNlDm3l6+5HG63CNupdL4zUdi2WQc/ChCeTABVoXS+M9zusAakNbs/BCEv5uJMA41xN6f+OdyeBy7Cbm9xKRHe1EWXiSCiXOekcS0t+w//u8v2+z+4vEtyBIdqiSiSuyOLXsLMIUUoP2oqe/9k57YuKUggVG4d/NhBRDbB4r37t90zwF1S/CyBZkpRZiIINNNdUvxs5+cOA0pLBcDv9dDPIooQsKLz3wIA0m7fWEhEo6SqMhOEXPevi+ei0wAGrPqOzrDCU3DfNWCGXDnmgwg/AQBye4vyCXRAtiAzwuCJgoBC2ULMCgGFgmGVHGTBQJ4gwCNbiGlhekQwyDJAEgT2CDD3jZkLcQgDHjsRJeoZtHB0HhY9NRWjPIOR4tA19AOcu34Nn35zAsv++SmCd+/qHp+IEinNW8x6BXz1yfGofPlnmsY4cKEeW47X4EJjIwa4XBiXPRTzJxTALsI/W4qEXXXf4IX1azXpUotdz2BLpkzT1P/DIwdQvGVjl22bjh3B9tqvsH3hYtXjPjMiB7mDh+DElUua9KlB/demt4GIMHxAhur+7YqCd6rCz3368txZVJ38WoM6YGh6uqb+atHNgGSHAzYNaaL++jUEesjTtZe1fXs9Lrem/mrRzQCt1F272uP+b2/e0DQ+t7dp6q8W3QzgUEhTf1es75jatelTi35ngOppwH2buElBfRXLAMlYBkjGMkAylgGSMawBl/1+PLd2Nd78+G+96rf5PzV4bu1q/PXooZhpiyaGNcDjdmP/hXpsPl4DhSOvF35+5hT2nT8Hp13XMpdqDGuAIELOIA/aQiGc8l3BsIfUkbL7ddRyvrp0EQAwyvOoLjq1YlgDAOC1cRMBAO9UfYIMVypGDhzUbdvpI0fhL0cO4sx3VzEmMxujPIN1VKoeQxuwcNJTeNzzKHb/tw4vrKvEb2bMRoYr9YF2v5w6HdWnalG05SMAQPnzL0tQqw5DJ0qbEKh48RUUrnsfBy7U41jDt1hY8DScdjtsRFDAAAObj9fgfON1AEDJMzORNyRLtvSIMbQBADA2Kxt7ikvwyoYPcPqqDxV7doVt57QnYO3ceSh8Ir5m2RjeAAAY1n8Adi1+G5uOHcG/6k7ji7On0dzaCiLCuOzHMG1kDl7MG4sf9Ff/wEcWcWEAAKQ4HFiQX4AF+QWoPlWLVzesw5zc0dgwb4FsaZow9EXYDMSlAf1TXCgYNhw5cXKv3xNxk4LuZ8LQYdjxRrFsGVEhLs+AvoRlgGQMkYLaQiG0hNpjHkeQQHJCQszj9AZDGHDj7m1cCQZiHifRZkdORvf1JBlYKUgyhjgD0p3JSElwxDyOION936QboDTuhWi7hSSd4oUA2DKmAjaXThF7RroBbZe2InjzDIJ3YzdLfnBq11lhIm0MKMky4B7ra4B3v4xdevjsNcZYgz6fMV5SNBmGOAN+PARYkh/DFORiw05OlW6AcA7C5BG3MXmEnkGl/7fvIV1JwoilsiVIRboBAHDz7h003m6K6phpziRkJBvjTqcnDGFAa6gdTa2tUR3TaTdWzac7DGGAw2aHyxHdX8KJcTIzzhAq+zmT0M+p129hY2H9DpCMZYBkLAMko5sBTS0t8Dc36xWu11zx35QSV9czoPZ8vZ7hesXJSw1S4upqwO82rNczXMSs2rYV5699JyW2brehJGw4eq4eT7zxOhbMmIWc7Gy4JN56toXacd7nw86jh7DzyGGIrCFSdOj6vqDQ9UZwo7Z3OsSEhATYHssGaXiZiFoEwH69gtnS00Fpct5K0i2JDtiGDJZy8AH22xnkIyBNl3iCYPMMAg8cCLS2glnRJWw4CARKsAMSSxYM8tmJ2QeikXoGJkGAM9Ggj0j0g5h9ggGfbCFmhQGfAMgyQBrkExA4KFuGaRE4KALB9ioAQdlaTEgwEGyvEqisbGLmatlqzAYzV6Oysqnj5leQqrVwLdTDxBvRWQsKJKV/DLDm1aEtIoRxIpg8YDvuraS3ezc7CsZfIdBc2drMAAM/b/lT2Vl8f7qY21u8l4DJ0pSZAeY9/hUVUzo/dimAKIryeymiTITCSpeZaF2WLWzdf/hC4qQJ/YisZa1iATNWBVeuWXf/tnDlGHJ7i3ZayxpGGcZW/4rVL3VcAv5PuBosB5D0EhjH9VPXx2F87U8JzPv+wUdPc7aTvEWZCcAxAsXfK0gMBTe0ttnz75SXh329e7dPIe4sr2gItNmHMuMfMdXXh2HmTf7k4A+7O/iI8K8WKM1b/FtmfpeIzF7CjwhmZgClgRUVf3hY24gWb27Zd2ivc2J+FRM/TkTZ0RDZV2HmfaTQ84GVFRsjaN77h1IdCz+jDITRqhT2WbiWCUsDZRU7etNLdUpJ9S4uFKDZAGYBlKl2nPiGGwDsVMDVweVrVBU0o5LTk0sWjbXBNk0Aw5k4i4BMMGWB0DcWiWPcAvFFBhoIaFCAM4oiPm9euUrbykEA/geBC2INS8TDjQAAAABJRU5ErkJggg=="
+  },
+  {
     "id": "games",
     "name": "ألعاب برامج بوك",
     "about": "6 ألعاب من المتصفح بنفس الحساب: اكسب كوينز وافتح بيها المميزات في البرامج.",
