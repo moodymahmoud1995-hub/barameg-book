@@ -575,15 +575,15 @@
     "id": "khazna",
     "name": "خزنة",
     "about": "خزنة صور متشفّرة وقفل للتطبيقات برقم سري أو بصمة: حط الصور الخاصة في الخزنة وامسحها من المعرض، واقفل واتساب أو البنك أو أي تطبيق، فلو حد مسك موبايلك ميعرفش يفتحهم.",
-    "version": "1.0",
-    "released": "2026-12-26",
-    "release": "https://github.com/moodymahmoud1995-hub/barameg-book/releases/tag/khazna-1.0",
+    "version": "1.1",
+    "released": "2026-12-27",
+    "release": "https://github.com/moodymahmoud1995-hub/barameg-book/releases/tag/khazna-1.1",
     "files": {
       "android": {
-        "name": "Khazna-1.0.apk",
-        "url": "https://github.com/moodymahmoud1995-hub/barameg-book/releases/download/khazna-1.0/Khazna-1.0.apk",
-        "bytes": 1893470,
-        "sha256": "fbe129543bc32287eebd311d72e181d717a33d1e7895324ba87f425273e79ef3"
+        "name": "Khazna-1.1.apk",
+        "url": "https://github.com/moodymahmoud1995-hub/barameg-book/releases/download/khazna-1.1/Khazna-1.1.apk",
+        "bytes": 1893146,
+        "sha256": "684cc356af054f0cee55233adcbb07d85a248e5a8943fdd0317a578d6a5ccf66"
       }
     },
     "screenshots": [
@@ -595,7 +595,7 @@
       "screenshots/khazna/06-apps-perms.png"
     ],
     "changes": [
-      "أول نسخة: خزنة صور متشفّرة وقفل للتطبيقات بالرقم السري أو البصمة"
+      "خزنة بقت كلها ببلاش: صور من غير حد، وقفل أي عدد تطبيقات، من غير كوينز"
     ],
     "stats": {
       "server": "https://yygnvofzglitvpitretk.supabase.co",
